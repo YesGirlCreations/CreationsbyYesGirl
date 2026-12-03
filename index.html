@@ -366,19 +366,95 @@
       .affirmation-banner { border-radius: 18px; }
       .affirmation-wrap { padding: 7px; border-radius: 23px; }
     }
+
+
+    /* YES GIRL BUTTERFLIES: flutter around the portrait logo */
+    .hero {
+      position: relative;
+      isolation: isolate;
+    }
+    .butterfly-flight {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      border-radius: inherit;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .butterfly-flight .butterfly {
+      position: absolute;
+      display: block;
+      font-size: clamp(25px, 3.2vw, 39px);
+      line-height: 1;
+      opacity: .9;
+      filter: drop-shadow(0 4px 5px rgba(93, 44, 126, .22));
+      will-change: transform;
+    }
+    .butterfly-flight .b1 {
+      top: 105px; left: calc(50% - 285px);
+      animation: yesgirl-fly-one 8s ease-in-out infinite;
+    }
+    .butterfly-flight .b2 {
+      top: 150px; right: calc(50% - 285px);
+      animation: yesgirl-fly-two 9s ease-in-out infinite;
+      animation-delay: -2s;
+    }
+    .butterfly-flight .b3 {
+      top: 315px; left: calc(50% - 255px);
+      animation: yesgirl-fly-three 10s ease-in-out infinite;
+      animation-delay: -4s;
+    }
+    .butterfly-flight .b4 {
+      top: 340px; right: calc(50% - 255px);
+      animation: yesgirl-fly-one 11s ease-in-out infinite;
+      animation-delay: -5s;
+    }
+    .butterfly-flight .b5 {
+      top: 34px; left: calc(50% + 205px);
+      font-size: 27px;
+      animation: yesgirl-fly-two 7s ease-in-out infinite;
+      animation-delay: -1s;
+    }
+    @keyframes yesgirl-fly-one {
+      0%, 100% { transform: translate(0, 0) rotate(-9deg) scale(.94); }
+      25% { transform: translate(24px, -22px) rotate(12deg) scale(1.06); }
+      55% { transform: translate(42px, 13px) rotate(-5deg) scale(.98); }
+      78% { transform: translate(13px, 29px) rotate(10deg) scale(1.04); }
+    }
+    @keyframes yesgirl-fly-two {
+      0%, 100% { transform: translate(0, 0) rotate(10deg) scale(1); }
+      30% { transform: translate(-27px, 20px) rotate(-12deg) scale(.92); }
+      62% { transform: translate(-43px, -18px) rotate(8deg) scale(1.08); }
+    }
+    @keyframes yesgirl-fly-three {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      35% { transform: translate(17px, -28px) rotate(15deg); }
+      70% { transform: translate(-12px, -12px) rotate(-12deg); }
+    }
+    @media (max-width: 650px) {
+      .butterfly-flight .b1 { top: 92px; left: 5%; }
+      .butterfly-flight .b2 { top: 135px; right: 5%; }
+      .butterfly-flight .b3 { top: 285px; left: 4%; }
+      .butterfly-flight .b4 { top: 300px; right: 4%; }
+      .butterfly-flight .b5 { top: 28px; left: auto; right: 16%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .butterfly-flight .butterfly { animation: none !important; }
+    }
   </style>
 </head>
 
 <body>
 
 <header id="home">
-  <div class="butterfly b1">🦋</div>
-  <div class="butterfly b2">🦋</div>
-  <div class="butterfly b3">🦋</div>
-  <div class="butterfly b4">🦋</div>
-  <div class="butterfly b5">🦋</div>
-
   <div class="hero">
+    <div class="butterfly-flight" aria-hidden="true">
+      <span class="butterfly b1">🦋</span>
+      <span class="butterfly b2">🦋</span>
+      <span class="butterfly b3">🦋</span>
+      <span class="butterfly b4">🦋</span>
+      <span class="butterfly b5">🦋</span>
+    </div>
 <img class="portrait-logo" src="yesgirl-portrait-logo.jpeg" alt="Amber and the Creations by Yes Girl logo with watercolor butterflies and flowers">
 
    <div class="eyebrow">You are loved. 💜 You are chosen. 🦋 You are worthy.🤍 You are never alone.</div>
