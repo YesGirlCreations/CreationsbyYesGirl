@@ -441,6 +441,104 @@
     @media (prefers-reduced-motion: reduce) {
       .butterfly-flight .butterfly { animation: none !important; }
     }
+
+    /* FREE GIFT FEATURE — a simple, welcoming home for the first devotional */
+    .free-gift-section {
+      padding-top: 58px;
+      padding-bottom: 64px;
+    }
+    .free-gift-card {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: clamp(28px, 5vw, 54px) clamp(18px, 4vw, 42px);
+      border-radius: 34px;
+      background:
+        radial-gradient(circle at 8% 8%, rgba(255,255,255,.98), transparent 28%),
+        radial-gradient(circle at 94% 12%, rgba(255,219,239,.78), transparent 28%),
+        linear-gradient(145deg, rgba(255,255,255,.96), rgba(248,239,255,.96) 55%, rgba(239,249,255,.96));
+      border: 2px solid rgba(255,255,255,.98);
+      box-shadow: 0 20px 55px rgba(100,50,130,.16);
+    }
+    .free-gift-kicker {
+      display: inline-block;
+      margin: 0 auto 12px;
+      padding: 8px 17px;
+      border-radius: 999px;
+      color: #843b86;
+      background: #fff;
+      border: 1px solid rgba(192,68,145,.18);
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: .04em;
+    }
+    .free-gift-title {
+      margin: 8px 0 12px;
+      color: #59316f;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.15;
+    }
+    .free-gift-description {
+      max-width: 720px;
+      margin: 0 auto 24px;
+      color: #49345a;
+      font-size: clamp(17px, 2.2vw, 20px);
+    }
+    .free-gift-video-wrap {
+      max-width: 390px;
+      margin: 28px auto 34px;
+      padding: 12px;
+      border-radius: 28px;
+      background: rgba(255,255,255,.88);
+      border: 1px solid rgba(190,145,220,.35);
+      box-shadow: 0 12px 34px rgba(100,50,130,.12);
+    }
+    .free-gift-video-wrap video {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 690px;
+      object-fit: contain;
+      border-radius: 19px;
+      background: #241b2a;
+    }
+    .free-gift-video-heading {
+      color: #713b91;
+      margin: 28px 0 8px;
+      font-size: clamp(22px, 3vw, 27px);
+    }
+    .free-gift-video-caption {
+      color: #6b4b7d;
+      margin: 0 auto 12px;
+      font-size: 16px;
+    }
+    .free-gift-resource {
+      max-width: 760px;
+      margin: 26px auto 0;
+      padding: clamp(22px, 4vw, 34px);
+      border-radius: 26px;
+      background: rgba(255,255,255,.84);
+      border: 1px solid rgba(190,145,220,.32);
+      box-shadow: 0 10px 30px rgba(100,50,130,.09);
+    }
+    .free-gift-resource h3 {
+      color: #713b91;
+      margin: 8px 0;
+    }
+    .free-gift-resource p {
+      font-size: 17px;
+      margin: 10px auto 18px;
+    }
+    .free-gift-note {
+      margin: 22px auto 0;
+      color: #6b4b7d;
+      font-size: 16px;
+      font-style: italic;
+    }
+    @media (max-width: 650px) {
+      .free-gift-card { border-radius: 25px; }
+      .free-gift-resource { border-radius: 20px; }
+    }
+
   </style>
 </head>
 
@@ -725,33 +823,66 @@
   </div>
 </section>
 
+
+<section id="free-gift" class="free-gift-section">
+  <div class="free-gift-card">
+    <div class="free-gift-kicker">A LITTLE GIFT FROM MY HEART TO YOURS 🦋</div>
+    <h1 class="free-gift-title">🎁 My FREE Gift to YOU ❤️</h1>
+
+    <h2 class="free-gift-video-heading">A Little Message from Amber 🦋</h2>
+    <p class="free-gift-video-caption">I wanted to share the heart behind this little gift with you.</p>
+    <div class="free-gift-video-wrap">
+      <video controls playsinline preload="metadata">
+        <source src="videos/amber-free-gift-message.mp4" type="video/mp4">
+        Your browser does not support the video player. You can still download the journal below.
+      </video>
+    </div>
+
+    <p class="free-gift-description">
+      I hope this little gift encourages you to slow down, spend some quiet time with our Father,
+      and remember that you are loved, chosen, and never alone.
+    </p>
+
+    <div class="free-gift-resource">
+      <div class="icon" aria-hidden="true">📖🦋</div>
+      <h2 style="color:#8b438e; margin:0 0 8px;">One YES at a Time</h2>
+      <h3>A Weekly Prayer &amp; Reflection Journal</h3>
+      <p>
+        A simple, seven-day invitation to spend intentional time with God through Scripture,
+        prayer, gratitude, and reflection.
+      </p>
+      <div class="button-row">
+        <a class="button"
+           href="/downloads/One_YES_at_a_Time_Prayer_Journal_Closing_Page_Final.pdf"
+           download>
+          📖 Download the Printable Journal
+        </a>
+        <a class="button light"
+           href="/downloads/One_YES_at_a_Time_Prayer_Journal_Fillable.pdf"
+           download>
+          ✍️ Get the Fillable Journal
+        </a>
+      </div>
+      <p class="free-gift-note">
+        Both editions are yours, completely FREE. No purchase or sign-up required. ❤️
+      </p>
+    </div>
+
+    <p class="free-gift-note">
+      More gifts may be added as they are ready. For now, enjoy this one and take it
+      <strong>one YES at a time.</strong>
+    </p>
+    <p style="margin:18px auto 0; color:#843b86; font-weight:bold;">
+      I love you, but Jesus loves you more! ❤️ Amber
+    </p>
+  </div>
+</section>
+
 <footer>
   <p>© 2026 Creations By Yes Girl • Amber</p>
   <p>One YES at a time. 🦋</p>
- </p>
-
-  <div style="margin-top:25px;">
-    <a href="/downloads/One_YES_at_a_Time_Prayer_Journal_Closing_Page_Final.pdf"
-       download
-       style="display:inline-block; margin:8px; padding:13px 22px; background:#8950a8; color:white; border-radius:25px; text-decoration:none; font-weight:bold;">
-       📖 Printable Prayer Journal
-    </a>
-
-    <a href="/downloads/One_YES_at_a_Time_Prayer_Journal_Fillable.pdf"
-       download
-       style="display:inline-block; margin:8px; padding:13px 22px; background:#d45b9a; color:white; border-radius:25px; text-decoration:none; font-weight:bold;">
-       ✍️ Type &amp; Save Prayer Journal
-    </a>
-  </div>
-
-  <p style="color:#8950a8; font-weight:bold; margin-top:20px;">
-    One YES at a time. ❤️
-  </p>
-
-</section>
-<footer id="free-gift">
-  <h2 style="color:white;">🎁 My FREE Gift to YOU ❤️</h2>
-  <p> A little gift from my heart. Enjoy this prayer journal as a reminder that you are loved, chosen, and never alone. 💜</p>
+  <p><a href="#welcome" style="color:#fff;">Back to the top ↑</a></p>
+</footer>
 
 </body>
 </html>
