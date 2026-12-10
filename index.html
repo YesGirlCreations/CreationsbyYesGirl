@@ -447,18 +447,123 @@
       padding-top: 58px;
       padding-bottom: 64px;
     }
+    .free-gift-section {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 8% 12%, rgba(255,255,255,.75), transparent 28%),
+        radial-gradient(ellipse at 92% 18%, rgba(255,191,224,.36), transparent 30%),
+        radial-gradient(ellipse at 50% 92%, rgba(178,225,255,.32), transparent 34%),
+        linear-gradient(135deg, rgba(255,231,245,.55), rgba(231,220,255,.48), rgba(220,246,255,.5));
+    }
     .free-gift-card {
-      max-width: 980px;
+      position: relative;
+      isolation: isolate;
+      max-width: 1040px;
       margin: 0 auto;
-      padding: clamp(28px, 5vw, 54px) clamp(18px, 4vw, 42px);
+      padding: clamp(28px, 5vw, 58px) clamp(18px, 4vw, 46px);
+      border-radius: 42px;
+      background:
+        radial-gradient(circle at 5% 8%, rgba(255,255,255,.98), transparent 26%),
+        radial-gradient(circle at 96% 10%, rgba(255,211,236,.72), transparent 28%),
+        radial-gradient(circle at 12% 92%, rgba(202,239,255,.55), transparent 30%),
+        linear-gradient(145deg, #fffafd 0%, #f8efff 48%, #effaff 100%);
+      border: 4px solid rgba(255,255,255,.96);
+      outline: 1px solid rgba(199,143,220,.32);
+      box-shadow: 0 24px 65px rgba(100,50,130,.19), 0 0 0 9px rgba(255,255,255,.22);
+    }
+    .free-gift-card::before,
+    .free-gift-card::after {
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .22;
+      font-size: clamp(76px, 12vw, 130px);
+      line-height: 1;
+    }
+    .free-gift-card::before {
+      content: "🦋";
+      top: 18px;
+      left: 20px;
+      transform: rotate(-18deg);
+    }
+    .free-gift-card::after {
+      content: "🌸";
+      right: 18px;
+      bottom: 18px;
+      transform: rotate(14deg);
+    }
+    .free-library-welcome {
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto 42px;
+      padding: clamp(30px, 5vw, 48px) clamp(18px, 4vw, 38px);
       border-radius: 34px;
       background:
-        radial-gradient(circle at 8% 8%, rgba(255,255,255,.98), transparent 28%),
-        radial-gradient(circle at 94% 12%, rgba(255,219,239,.78), transparent 28%),
-        linear-gradient(145deg, rgba(255,255,255,.96), rgba(248,239,255,.96) 55%, rgba(239,249,255,.96));
-      border: 2px solid rgba(255,255,255,.98);
-      box-shadow: 0 20px 55px rgba(100,50,130,.16);
+        radial-gradient(circle at 10% 10%, rgba(255,255,255,.95), transparent 25%),
+        radial-gradient(circle at 90% 90%, rgba(255,255,255,.72), transparent 24%),
+        linear-gradient(120deg, #ffe3f1 0%, #eee1ff 48%, #dff5ff 100%);
+      border: 3px solid rgba(255,255,255,.95);
+      box-shadow: 0 14px 34px rgba(117,64,145,.16), inset 0 0 0 1px rgba(194,145,222,.22);
     }
+    .free-library-welcome::before,
+    .free-library-welcome::after {
+      position: absolute;
+      pointer-events: none;
+      opacity: .72;
+      font-size: 38px;
+      filter: drop-shadow(0 3px 4px rgba(110,70,130,.15));
+    }
+    .free-library-welcome::before {
+      content: "🦋 ✨";
+      top: 14px;
+      left: 18px;
+    }
+    .free-library-welcome::after {
+      content: "✨ 🦋";
+      bottom: 12px;
+      right: 18px;
+    }
+    .free-library-welcome h1 {
+      margin: 0 0 8px;
+      color: #70468d;
+      font-size: clamp(30px, 5vw, 44px);
+    }
+    .free-library-welcome h2 {
+      margin: 0 0 22px;
+      color: #8b438e;
+      font-size: clamp(22px, 3.5vw, 30px);
+      text-shadow: 0 2px 0 rgba(255,255,255,.8);
+    }
+    .free-library-welcome .button {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(110deg, #8a3caf, #d44b9b, #6d70d8);
+      border: 3px solid rgba(255,255,255,.88);
+      box-shadow: 0 9px 22px rgba(123,63,161,.24);
+      letter-spacing: .04em;
+    }
+    .free-gift-video-wrap {
+      max-width: 410px;
+      padding: 13px;
+      border: 4px solid transparent;
+      background:
+        linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(135deg, #d98bdc, #f3a6c6, #9bd9ef, #bda1e8) border-box;
+      box-shadow: 0 16px 38px rgba(100,50,130,.2);
+    }
+    .free-gift-video-wrap video {
+      border: 2px solid rgba(255,255,255,.9);
+    }
+    .free-gift-video-heading {
+      display: inline-block;
+      padding: 8px 22px;
+      border-radius: 999px;
+      background: linear-gradient(100deg, rgba(255,232,245,.9), rgba(238,229,255,.9), rgba(228,247,255,.9));
+      border: 1px solid rgba(190,145,220,.3);
+      text-shadow: 0 1px 0 white;
+    }
+
     .free-gift-kicker {
       display: inline-block;
       margin: 0 auto 12px;
@@ -535,8 +640,14 @@
       font-style: italic;
     }
     @media (max-width: 650px) {
-      .free-gift-card { border-radius: 25px; }
+      .free-gift-card { border-radius: 27px; }
       .free-gift-resource { border-radius: 20px; }
+      .free-library-welcome { border-radius: 25px; }
+      .free-library-welcome::before { font-size: 25px; top: 8px; left: 9px; }
+      .free-library-welcome::after { font-size: 25px; bottom: 8px; right: 9px; }
+      .free-library-welcome h1 { padding: 18px 4px 0; }
+      .free-gift-card::before { top: 8px; left: 8px; font-size: 65px; }
+      .free-gift-card::after { right: 8px; bottom: 8px; font-size: 65px; }
     }
 
   </style>
@@ -826,6 +937,13 @@
 
 <section id="free-gift" class="free-gift-section">
   <div class="free-gift-card">
+    <div class="free-library-welcome">
+      <div class="free-gift-kicker">✨ CREATIONS BY YES GIRL ✨</div>
+      <h1>🦋 FREE GIFTS FOR YOU! 🦋</h1>
+      <h2><em>Because you are LOVED. ❤️</em></h2>
+      <a class="button" href="#devotional-library">EXPLORE THE FREE GIFT LIBRARY</a>
+      <p class="free-gift-note" style="margin-bottom:0;">One YES at a time. 💜</p>
+    </div>
     <div class="free-gift-kicker">A LITTLE GIFT FROM MY HEART TO YOURS 🦋</div>
     <h1 class="free-gift-title">🎁 My FREE Gift to YOU ❤️</h1>
 
@@ -843,7 +961,7 @@
       and remember that you are loved, chosen, and never alone.
     </p>
 
-    <h2 class="free-gift-video-heading">Your Free Devotional Library 📖</h2>
+    <h2 id="devotional-library" class="free-gift-video-heading">Your Free Devotional Library 📖</h2>
     <p class="free-gift-description">Choose a devotional below. Each resource is freely available to encourage your time with God. We will add a companion video to each devotional as it is ready.</p>
 
     <div class="free-gift-resource">
